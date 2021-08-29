@@ -15,12 +15,12 @@ public class NaurokUser
 ## Методы
 | Метод| Описание |
 | --- | --- |
-| [GetSessionAsync(long)](#) | Получить сессию выполнения теста |
 | [EndSessionAsync(long)](#) | Завершить сессию выполнения теста |
-| [SaveAnswerAsync(long,  long, QuestionType, int, long[], bool, string?)](#) | Сохранить ответ на вопрос |
-| [SaveAnswerAsync(long, QuestionInfo, long[], bool, string?)](#) | Сохранить ответ на вопрос |
-| [SaveAnswerAsync(TestPassingSession, long, long[], string?)](#) | Сохранить ответ на вопрос |
 | [GetFlashCardsAsync(long, string)](#) | Получить флеш-карты |
 | [GetMatchGameCardsAndBestAsync(long, string)](#) | Получить карточки игры на сопостовление вопросов с ответами и лучшую (наименьшую) длительность игры |
 | [GetMatchGameCardsAsync(long, string)](#) | Получить карточки игры на сопостовление вопросов с ответами |
+| [GetSessionAsync(long)](#) | Получить сессию выполнения теста |
+| [SaveAnswerAsync(TestPassingSession, long, long[], string?)](#) | Сохранить ответ на вопрос |
+| [SaveAnswerAsync(long, QuestionInfo, long[], bool, string?)](#) | Сохранить ответ на вопрос |
+| [SaveAnswerAsync(long, long, QuestionType, int, long[], bool, string?)](#) | Сохранить ответ на вопрос |
 | [SaveMatchGameResultAsync(long, TimeSpan, string)](#) | Сохранить результат прохождения игры на сопоставления вопросов с ответами |
