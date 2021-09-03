@@ -9,8 +9,8 @@ public class NaurokUser
 ## Конструкторы
 | Конструктор| Описание |
 | --- | --- |
-| [NaurokUser()](#) | Конструктор по умолчанию. |
-| [NaurokUser(HttpClientHandler)](#) | Конструктор со специальным обработчиком. |
+| [NaurokUser()](../NaurokUser-Конструкторы#naurokuser) | Конструктор по умолчанию. |
+| [NaurokUser(HttpClientHandler)](../NaurokUser-Конструкторы#naurokuserhttpclienthandler) | Конструктор со специальным обработчиком. |
 
 ## Методы
 | Метод| Описание |
