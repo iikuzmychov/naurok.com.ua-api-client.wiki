@@ -1,7 +1,7 @@
 ## Определение
 Пространство имён: [KuzCode.NaurokApiClient](https://github.com/IhorKuzmichov/KuzCode.NaurokApiClient/tree/master/KuzCode.NaurokApiClient)
 
-Инициализация нового экземпляра класса [NaurokUser](../NaurokUser).
+Инициализация нового экземпляра класса [NaurokUser](NaurokUser).
 
 ## Перезагрузки
 | Конструктор| Описание |
