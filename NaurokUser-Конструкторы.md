@@ -15,7 +15,7 @@
 public NaurokUser();
 ```
 ### Замечания
-Использование этого конструктора эквивалентно вызову конструктора [NaurokUser(new HttpClientHandler()](#naurokuserhttpclienthandler)).
+Использование этого конструктора эквивалентно вызову конструктора [NaurokUser(new HttpClientHandler())](#naurokuserhttpclienthandler).
 
 ## NaurokUser(HttpClientHandler)
 Конструктор со специальным обработчиком.
