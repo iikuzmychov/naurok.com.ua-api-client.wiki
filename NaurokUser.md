@@ -15,7 +15,7 @@ public class NaurokUser
 ## Методы
 | Метод| Описание |
 | --- | --- |
-| [EndSessionAsync(long)](NaurokUser-Методы#getsessionasynclong) | Завершить сессию выполнения теста. |
+| [EndSessionAsync(long)](#) | Завершить сессию выполнения теста. |
 | [Equals(object)](https://docs.microsoft.com/en-us/dotnet/api/system.object.equals?view=net-5.0#System_Object_Equals_System_Object_)| Определяет, равен ли указанный объект текущему объекту. (Унаследован от [object](https://docs.microsoft.com/en-us/dotnet/api/system.object?view=net-5.0)) |
 | [GetFlashCardsAsync(long, string)](#) | Получить флеш-карты. |
 | [GetHashCode()](https://docs.microsoft.com/en-us/dotnet/api/system.object.gethashcode?view=net-5.0#System_Object_GetHashCode) | Служит хеш-функцией по умолчанию. (Унаследован от [object](https://docs.microsoft.com/en-us/dotnet/api/system.object?view=net-5.0)) |
